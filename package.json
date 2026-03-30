@@ -1,0 +1,9 @@
+{
+  "name": "football2",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo \"No build needed (backend deps installed via vercel.json)\""
+  }
+}
+
